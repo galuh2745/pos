@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="Snack menu">
+  <rect width="640" height="420" rx="42" fill="#fff7ed"/>
+  <circle cx="510" cy="86" r="75" fill="#f4c542" opacity=".38"/>
+  <circle cx="126" cy="326" r="88" fill="#d62828" opacity=".1"/>
+  <ellipse cx="320" cy="324" rx="210" ry="36" fill="#1f2937" opacity=".12"/>
+  <path d="M198 116h244l-33 220c-4 28-28 49-56 49h-66c-28 0-52-21-56-49l-33-220Z" fill="#d62828"/>
+  <path d="M224 151h192l-25 176c-3 20-20 35-40 35h-62c-20 0-37-15-40-35l-25-176Z" fill="#ef4444"/>
+  <path d="M239 79h34l25 213h-45L239 79Z" fill="#fbbf24"/>
+  <path d="M300 62h35l-6 230h-47l18-230Z" fill="#f59e0b"/>
+  <path d="M370 78h34l-20 214h-45l31-214Z" fill="#fbbf24"/>
+  <path d="M199 116h242" stroke="#991b1b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M280 159h78" stroke="#fff7ed" stroke-width="13" stroke-linecap="round" opacity=".45"/>
+</svg>

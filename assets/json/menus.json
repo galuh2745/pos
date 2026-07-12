@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Celup Original",
+    "categoryId": 1,
+    "category": "Chicken",
+    "price": 17000,
+    "status": "Aktif",
+    "image": "assets/images/menu-chicken.svg"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Celup Spicy",
+    "categoryId": 1,
+    "category": "Chicken",
+    "price": 19000,
+    "status": "Aktif",
+    "image": "assets/images/menu-chicken.svg"
+  },
+  {
+    "id": 3,
+    "name": "Chicken Celup Cheese",
+    "categoryId": 1,
+    "category": "Chicken",
+    "price": 21000,
+    "status": "Aktif",
+    "image": "assets/images/menu-chicken.svg"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Blackpepper",
+    "categoryId": 1,
+    "category": "Chicken",
+    "price": 20000,
+    "status": "Aktif",
+    "image": "assets/images/menu-chicken.svg"
+  },
+  {
+    "id": 5,
+    "name": "Rice Bowl Original",
+    "categoryId": 2,
+    "category": "Rice Bowl",
+    "price": 18000,
+    "status": "Aktif",
+    "image": "assets/images/menu-rice.svg"
+  },
+  {
+    "id": 6,
+    "name": "Rice Bowl Sambal Matah",
+    "categoryId": 2,
+    "category": "Rice Bowl",
+    "price": 21000,
+    "status": "Aktif",
+    "image": "assets/images/menu-rice.svg"
+  },
+  {
+    "id": 7,
+    "name": "Rice Bowl Geprek",
+    "categoryId": 2,
+    "category": "Rice Bowl",
+    "price": 22000,
+    "status": "Aktif",
+    "image": "assets/images/menu-rice.svg"
+  },
+  {
+    "id": 8,
+    "name": "Rice Bowl Korean Sauce",
+    "categoryId": 2,
+    "category": "Rice Bowl",
+    "price": 23000,
+    "status": "Aktif",
+    "image": "assets/images/menu-rice.svg"
+  },
+  {
+    "id": 9,
+    "name": "French Fries",
+    "categoryId": 3,
+    "category": "Snack",
+    "price": 12000,
+    "status": "Aktif",
+    "image": "assets/images/menu-snack.svg"
+  },
+  {
+    "id": 10,
+    "name": "Onion Ring",
+    "categoryId": 3,
+    "category": "Snack",
+    "price": 13000,
+    "status": "Aktif",
+    "image": "assets/images/menu-snack.svg"
+  },
+  {
+    "id": 11,
+    "name": "Nugget Celup",
+    "categoryId": 3,
+    "category": "Snack",
+    "price": 14000,
+    "status": "Aktif",
+    "image": "assets/images/menu-snack.svg"
+  },
+  {
+    "id": 12,
+    "name": "Kulit Crispy",
+    "categoryId": 3,
+    "category": "Snack",
+    "price": 15000,
+    "status": "Aktif",
+    "image": "assets/images/menu-snack.svg"
+  },
+  {
+    "id": 13,
+    "name": "Es Teh Manis",
+    "categoryId": 4,
+    "category": "Drink",
+    "price": 6000,
+    "status": "Aktif",
+    "image": "assets/images/menu-drink.svg"
+  },
+  {
+    "id": 14,
+    "name": "Lemon Tea",
+    "categoryId": 4,
+    "category": "Drink",
+    "price": 9000,
+    "status": "Aktif",
+    "image": "assets/images/menu-drink.svg"
+  },
+  {
+    "id": 15,
+    "name": "Thai Tea",
+    "categoryId": 4,
+    "category": "Drink",
+    "price": 12000,
+    "status": "Aktif",
+    "image": "assets/images/menu-drink.svg"
+  },
+  {
+    "id": 16,
+    "name": "Air Mineral",
+    "categoryId": 4,
+    "category": "Drink",
+    "price": 5000,
+    "status": "Aktif",
+    "image": "assets/images/menu-drink.svg"
+  },
+  {
+    "id": 17,
+    "name": "Paket Celup Solo",
+    "categoryId": 5,
+    "category": "Paket Hemat",
+    "price": 25000,
+    "status": "Aktif",
+    "image": "assets/images/menu-package.svg"
+  },
+  {
+    "id": 18,
+    "name": "Paket Celup Duo",
+    "categoryId": 5,
+    "category": "Paket Hemat",
+    "price": 45000,
+    "status": "Aktif",
+    "image": "assets/images/menu-package.svg"
+  },
+  {
+    "id": 19,
+    "name": "Paket Family",
+    "categoryId": 5,
+    "category": "Paket Hemat",
+    "price": 88000,
+    "status": "Aktif",
+    "image": "assets/images/menu-package.svg"
+  },
+  {
+    "id": 20,
+    "name": "Paket Rame-Rame",
+    "categoryId": 5,
+    "category": "Paket Hemat",
+    "price": 132000,
+    "status": "Aktif",
+    "image": "assets/images/menu-package.svg"
+  }
+]

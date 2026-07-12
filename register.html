@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - BJ D'CELUP CHICKEN POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell single-auth">
+    <section class="auth-card">
+      <div class="brand auth-brand">
+        <span class="brand-mark">BJ</span>
+        <span>
+          <strong>BJ D'CELUP</strong>
+          <small>Chicken POS</small>
+        </span>
+      </div>
+      <p class="eyebrow">Akun Dummy</p>
+      <h2>Register</h2>
+      <form id="register-form" class="form-stack">
+        <label>Nama<input type="text" name="name" required></label>
+        <label>Username<input type="text" name="username" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <label>Konfirmasi Password<input type="password" name="confirmPassword" required></label>
+        <label>
+          Role
+          <select name="role" required>
+            <option value="Owner">Owner</option>
+            <option value="Kasir">Kasir</option>
+          </select>
+        </label>
+        <button class="button primary full" type="submit">Daftar</button>
+      </form>
+      <div class="auth-links"><a href="login.html">Kembali ke Login</a></div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Transaksi - BJ D'CELUP CHICKEN POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="app-page" data-page="transaction-history" data-role="Owner">
+  <div id="sidebar"></div>
+  <main class="app-main">
+    <header id="topbar" class="topbar" data-title="Riwayat Transaksi" data-subtitle="Filter invoice, outlet, kasir, dan cetak ulang struk"></header>
+    <section class="panel">
+      <div id="history-filters" class="filter-panel">
+        <label>Tanggal<input id="filter-date" type="date" value="2026-07-13"></label>
+        <label>Outlet<select id="filter-outlet"></select></label>
+        <label>
+          Kasir
+          <select id="filter-cashier">
+            <option value="all">Semua Kasir</option>
+            <option>Raka Saputra</option>
+            <option>Sinta Lestari</option>
+          </select>
+        </label>
+        <label>Search Invoice<input id="filter-search" type="search" placeholder="INV-260713"></label>
+      </div>
+      <div class="table-wrap">
+        <table id="transaction-table" class="data-table"></table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/history.js"></script>
+</body>
+</html>

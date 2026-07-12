@@ -1,0 +1,21 @@
+{
+  "todaySales": 4865000,
+  "todayTransactions": 128,
+  "todayMenusSold": 342,
+  "activeOutlets": 2,
+  "dailySales": [
+    { "day": "Sen", "total": 3200000 },
+    { "day": "Sel", "total": 4100000 },
+    { "day": "Rab", "total": 3800000 },
+    { "day": "Kam", "total": 4650000 },
+    { "day": "Jum", "total": 5200000 },
+    { "day": "Sab", "total": 6100000 },
+    { "day": "Min", "total": 4865000 }
+  ],
+  "recentActivities": [
+    "Kasir Raka menyelesaikan transaksi INV-260713-030.",
+    "Menu Chicken Celup Spicy diperbarui menjadi best seller.",
+    "Outlet Pringsewu membuka shift pagi.",
+    "Kasir Sinta mencetak ulang struk INV-260713-024."
+  ]
+}

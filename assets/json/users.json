@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Nadia Putri",
+    "username": "owner",
+    "password": "owner123",
+    "role": "Owner",
+    "outletId": 1
+  },
+  {
+    "id": 2,
+    "name": "Raka Saputra",
+    "username": "kasir1",
+    "password": "kasir123",
+    "role": "Kasir",
+    "outletId": 1
+  },
+  {
+    "id": 3,
+    "name": "Sinta Lestari",
+    "username": "kasir2",
+    "password": "kasir123",
+    "role": "Kasir",
+    "outletId": 2
+  }
+]

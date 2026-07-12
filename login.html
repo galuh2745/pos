@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - BJ D'CELUP CHICKEN POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <div class="brand auth-brand">
+        <span class="brand-mark">BJ</span>
+        <span>
+          <strong>BJ D'CELUP</strong>
+          <small>Chicken POS</small>
+        </span>
+      </div>
+      <h1>Point of Sale modern untuk UMKM F&B.</h1>
+      <p>Kelola order, cart, pembayaran, struk, dan riwayat transaksi dalam satu prototype profesional.</p>
+      <div class="demo-credential">
+        <span>Demo Owner: owner / owner123</span>
+        <span>Demo Kasir: kasir1 / kasir123</span>
+      </div>
+    </section>
+
+    <section class="auth-card">
+      <p class="eyebrow">Masuk Sistem</p>
+      <h2>Login</h2>
+      <form id="login-form" class="form-stack">
+        <label>
+          Username
+          <input type="text" name="username" placeholder="owner atau kasir1" required>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Masukkan password" required>
+        </label>
+        <label>
+          Role
+          <select name="role" required>
+            <option value="Owner">Owner</option>
+            <option value="Kasir">Kasir</option>
+          </select>
+        </label>
+        <button class="button primary full" type="submit">Login</button>
+      </form>
+      <div class="auth-links">
+        <a href="forgot-password.html">Forgot Password</a>
+        <a href="register.html">Register</a>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

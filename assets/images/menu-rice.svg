@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="Rice bowl menu">
+  <rect width="640" height="420" rx="42" fill="#f8fafc"/>
+  <circle cx="516" cy="94" r="86" fill="#d62828" opacity=".11"/>
+  <circle cx="132" cy="82" r="66" fill="#f4c542" opacity=".35"/>
+  <ellipse cx="320" cy="318" rx="220" ry="38" fill="#1f2937" opacity=".12"/>
+  <path d="M167 178h306c15 0 27 13 24 28l-26 112c-7 31-35 53-67 53H236c-32 0-60-22-67-53l-26-112c-3-15 9-28 24-28Z" fill="#ef4444"/>
+  <path d="M184 174c13-72 82-126 136-126s123 54 136 126H184Z" fill="#fff"/>
+  <path d="M219 170c10-42 53-76 91-76 40 0 89 34 101 76H219Z" fill="#f8fafc"/>
+  <path d="M243 109c28-18 75-19 107 3" fill="none" stroke="#e5e7eb" stroke-width="11" stroke-linecap="round"/>
+  <path d="M300 131c42-34 95-39 129-13 31 24 33 67 6 97-31 34-87 38-129 8-33-24-37-67-6-92Z" fill="#d97706"/>
+  <path d="M374 124c35 9 58 38 55 70-3 31-31 57-68 62 23-17 35-38 34-63 0-27-8-50-21-69Z" fill="#92400e" opacity=".36"/>
+  <rect x="190" y="247" width="260" height="20" rx="10" fill="#b91c1c" opacity=".25"/>
+</svg>

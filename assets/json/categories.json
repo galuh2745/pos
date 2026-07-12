@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken",
+    "icon": "drumstick"
+  },
+  {
+    "id": 2,
+    "name": "Rice Bowl",
+    "icon": "bowl"
+  },
+  {
+    "id": 3,
+    "name": "Snack",
+    "icon": "package"
+  },
+  {
+    "id": 4,
+    "name": "Drink",
+    "icon": "cup"
+  },
+  {
+    "id": 5,
+    "name": "Paket Hemat",
+    "icon": "badge"
+  }
+]

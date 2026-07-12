@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Outlet Bandar Lampung",
+    "address": "Jl. Teuku Umar No. 18, Bandar Lampung",
+    "phone": "0721-880-120",
+    "status": "Aktif"
+  },
+  {
+    "id": 2,
+    "name": "Outlet Pringsewu",
+    "address": "Jl. Ahmad Yani No. 7, Pringsewu",
+    "phone": "0729-441-330",
+    "status": "Aktif"
+  }
+]
